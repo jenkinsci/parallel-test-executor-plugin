@@ -11,7 +11,7 @@
     <f:textbox/>
   </f:entry>
   <f:dropdownDescriptorSelector field="parallelism" title="Degree of parallelism"/>
-  <f:dropdownDescriptorSelector field="testMode" title="Test mode"/>
+  <f:dropdownDescriptorSelector field="testMode" title="Test mode" default="${descriptor.defaultTestMode}"/>
   <f:entry field="testReportFiles" title="Test report directory in the test job">
     <f:textbox/>
   </f:entry>

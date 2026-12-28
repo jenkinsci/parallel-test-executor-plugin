@@ -223,6 +223,10 @@ public class ParallelTestExecutor extends Builder {
             return AutoCompletionCandidates.ofJobNames(AbstractProject.class, value, self, container);
         }
 
+        public TestMode getDefaultTestMode() {
+            return TestMode.getDefault();
+        }
+
         @Override
         public String getDisplayName() {
             return "Parallel test job execution";
